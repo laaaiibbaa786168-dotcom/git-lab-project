@@ -1,0 +1,35 @@
+body {
+  background: #f5f2ff;
+  color: #251b3e;
+  font: 1rem/1.65 system-ui, sans-serif;
+  margin: 0;
+}
+
+main {
+  max-width: 42rem;
+  margin: 3rem auto;
+  padding: 1.5rem;
+  background: white;
+  border-top: 4px solid #6941a5;
+}
+
+a { color: #55318b; }
+
+.treasure {
+  background: #111827;
+  color: #e2e8f0;
+}
+
+.treasure main {
+  background: #1e293b;
+  border-color: #67e8f9;
+}
+
+.treasure h1, .treasure h2, .treasure a { color: #67e8f9; }
+.treasure h1, .treasure h2 { font-family: monospace; }
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
